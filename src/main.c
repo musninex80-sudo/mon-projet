@@ -2,7 +2,7 @@
 #include "operations.h"
 
 int main() {
-    int x = 20, y = 5;
+    int x = 20, y = 10;
     printf("=== Calculatrice V2 - Affichage Ameliore===\n");
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
     printf("Soustraction : %d - %d = %d\n", x, y, soustraction(x, y));
